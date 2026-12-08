@@ -7,8 +7,6 @@
 
 - 🌱 I previously learned AI and ML at **AI VIETNAM**, intake **AIO2023**.
 
-- ✈️ I studied an exchange semester in 2023 wit fully-granted scholarship at **Frankfurt University of Applied Sciences**
-
 - 👯 I love to collaborate on projects/researches about AI, NLP, Langchain, LLM [Llama3-chatbot](https://github.com/MinDutch03/Llama3.1_chatbot)
 
 - 💬 Ask me about **AI, Machine Learning, Deep Learning**
