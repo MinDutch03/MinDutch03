@@ -13,7 +13,7 @@
 
 - 💬 Ask me about **AI, Machine Learning, Deep Learning**
 
-- 📫 How to reach me: **nguyenminhduc890@gmail.com** or my [LinkedIn](https://www.linkedin.com/in/minhduc030303/)
+- 📫 How to reach me: **duc@s5tech.co**.
 
 
 <h3 align="left">Connect with me:</h3>
